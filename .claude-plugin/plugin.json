@@ -1,0 +1,12 @@
+{
+  "name": "content-writing",
+  "version": "1.0.0",
+  "description": "Content writing primitives (draft, improve tone, export) for prose and publishing workspaces. Ships writing, blog, opinion-piece, and document-template scaffolds plus a provisioning skill.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/content-writing-plugin",
+  "license": "MIT",
+  "keywords": ["writing", "blog", "opinion", "prose", "publishing", "document-templates"]
+}
