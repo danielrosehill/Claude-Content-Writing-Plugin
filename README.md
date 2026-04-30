@@ -30,11 +30,10 @@ Part of the [danielrosehill Claude Code marketplace](https://github.com/danielro
 - `version-manager` — sequential version control for drafts
 - `archive-manager` — archival and workspace tidy-up
 
-### Provisioning skill
+### Skills
 
-- `/content-writing:new-workspace <name> [--variant=general-writing|blog|opinion-piece|document-templates] [--local-only] [--private]`
-
-Scaffolds a fresh writing workspace, personalises `CLAUDE.md` from `~/.claude/CLAUDE.md`, and (by default) creates a public GitHub repo.
+- `new-workspace` — scaffolds a fresh writing workspace, personalises `CLAUDE.md` from `~/.claude/CLAUDE.md`, and (by default) creates a public GitHub repo. Invoked via `/content-writing:new-workspace <name> [--variant=general-writing|blog|opinion-piece|document-templates] [--local-only] [--private]`.
+- `editorial-pipeline` — multi-stage sequential refinement of a draft: typo cleanup → UK English → flow & polish → headings → proofreading → source insertion → SEO polish. Bundles 7 stage-specific agent prompts and cross-cutting editorial rules; writes numbered intermediates so progression is inspectable. Folded in from the former Claude-Code-Writing-Squad repo.
 
 ## Pattern
 
